@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Paliwa PL",
+        "description": "ORLEN wholesale prices, estimated pump price (CPN formula) and next-day forecast. If CPN ends, set VAT 23% and margin 0.",
+        "data": {
+          "products": "Products",
+          "vat": "VAT (%)",
+          "margin": "Station margin (PLN/l)",
+          "scan_interval": "Refresh (minutes)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot reach the ORLEN API (possibly WAF blocking – try later).",
+      "no_data": "ORLEN API returned none of the selected products.",
+      "no_products": "Select at least one product."
+    },
+    "abort": {
+      "already_configured": "Integration is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Paliwa PL options",
+        "data": {
+          "products": "Products",
+          "vat": "VAT (%)",
+          "margin": "Station margin (PLN/l)",
+          "scan_interval": "Refresh (minutes)"
+        }
+      }
+    },
+    "error": {
+      "no_products": "Select at least one product."
+    }
+  }
+}

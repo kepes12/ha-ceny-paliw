@@ -1,0 +1,13 @@
+{
+  "domain": "paliwa_pl",
+  "name": "Paliwa PL – ceny i prognoza",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/TWOJ_LOGIN/ha-paliwa-pl",
+  "issue_tracker": "https://github.com/TWOJ_LOGIN/ha-paliwa-pl/issues",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "requirements": [],
+  "version": "0.1.0"
+}

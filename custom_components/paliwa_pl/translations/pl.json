@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Paliwa PL",
+        "description": "Ceny hurtowe ORLEN, szacunek ceny na stacji (wzór CPN) i prognoza na jutro. Jeśli program CPN wygaśnie, ustaw VAT 23% i marżę 0.",
+        "data": {
+          "products": "Produkty",
+          "vat": "VAT (%)",
+          "margin": "Marża stacji (zł/l)",
+          "scan_interval": "Odświeżanie (minuty)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Nie udało się połączyć z API ORLEN (może to być blokada WAF – spróbuj później).",
+      "no_data": "API ORLEN nie zwróciło wybranych produktów.",
+      "no_products": "Wybierz co najmniej jeden produkt."
+    },
+    "abort": {
+      "already_configured": "Integracja jest już skonfigurowana."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opcje Paliwa PL",
+        "data": {
+          "products": "Produkty",
+          "vat": "VAT (%)",
+          "margin": "Marża stacji (zł/l)",
+          "scan_interval": "Odświeżanie (minuty)"
+        }
+      }
+    },
+    "error": {
+      "no_products": "Wybierz co najmniej jeden produkt."
+    }
+  }
+}
